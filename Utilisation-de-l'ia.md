@@ -1,15 +1,12 @@
 # Utilisation de l'IA lors de la réalisation du script
+## Outil principal utilisé
+L'outil principal utilisé a été ChatGPT. J'ai choisi cet outil pour son efficacité dans le développement en Python.
 
-## Principal outil utilisé
+## Étapes et mesures d'utilisation
+Dans un premier temps, l'outil a été utilisé pour générer des idées concernant le script, car je ne savais pas vraiment par où commencer. J'ai donc posé le prompt suivant :
 
-Le principal outil utilisé à été Chatgpt, j'ai choisi cet outil pour son efficacité en python.
+"Comment devrais-je faire pour réaliser un script qui recevrait des fichiers CSV contenant des informations sur les stocks d'une entreprise, chaque fichier correspondant à une catégorie ou un département, et effectuer les opérations suivantes : consolider ces fichiers en une base unique, rechercher des informations rapidement (par produit, catégorie, prix, etc.) et générer un rapport récapitulatif exportable. Tout cela avec une gestion en ligne de commande interactive. Ne m'envoyez pas de code, uniquement les démarches à suivre."
 
-## Mesure d'utilisation
+En suivant les résultats de ce premier prompt, j'ai écrit une première version du code. Pour certaines parties spécifiques, j'ai également sollicité l'IA afin d'obtenir des indications supplémentaires. Une fois cette première version terminée, j'ai réalisé un commit de mon travail.
 
-L'outil a d'abord été utilisé afin de trouver des idées concernant le script, ne sachant pas vraiment par ou commencer je lui ai alors posé le prompt suivant: "Comment devrai-je faire pour réaliser un script qui recevrait des fichiers csv contenant des informations sur les stocks d'une entreprise, chaque fichier correspondant à une catégorie ou un département, et effectuer les operations suivantes: consolider ces fichiers en une base unique, 
-rechercher des informations rapidement (par produit, catégorie, prix, etc.) et générer un rapport récapitulatif exportable. Tout cela avec une gestion en ligne de commande interactive. Ne m'envoyez pas de code, uniquement les démarches à suivre."
-
-Ayant suivi les réultats du premier prompt, j'ai écris une premiére version du code en m'aidant encore de l'ia pour certaines parties du code. J'ai alors fait un commit de la premiére version du code.
-
-
-
+Ensuite, j'ai demandé à ChatGPT de me citer les bonnes pratiques de programmation en Python et de les appliquer à mon code. J'ai alors intégré les suggestions dans la dernière version modifiée du code, que j'ai ensuite poussée.
