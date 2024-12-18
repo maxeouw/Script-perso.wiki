@@ -9,8 +9,8 @@ Dans un premier temps, l'outil a été utilisé pour générer des idées concer
 
 En suivant les résultats de ce premier prompt, j'ai écrit une première version du code. Pour certaines parties spécifiques, j'ai également sollicité l'IA afin d'obtenir des indications supplémentaires. Une fois cette première version terminée, j'ai réalisé un commit de mon travail.
 
-Ensuite, j'ai demandé à ChatGPT de me citer les bonnes pratiques de programmation en Python et de les appliquer à mon code. Je lui ai ensuite demandé de me generer une série de test unitaires pour le script et ai modifié celui-ci en suivant les erreurs iniquées par les tests.
+Ensuite, j'ai demandé à ChatGPT de me citer les bonnes pratiques de programmation en Python et de les appliquer à mon code. Je lui ai ensuite demandé de me generer une série de test unitaires pour le script et ai modifié celui-ci en suivant les erreurs indiquées par les tests.
 
 ## Problémes rencontrés
 
-Certains des tests unitaires générés par l'IA n'était pas corrects. Nottement des tests concernant le calcul du nombre de colones des fichiers CSV qui affichaient le mauvais nombre de colones.
+Certains des tests unitaires générés par l'IA n'étaient pas corrects. Nottement des tests concernant le calcul du nombre de colones des fichiers CSV qui affichaient le mauvais nombre de colones.
