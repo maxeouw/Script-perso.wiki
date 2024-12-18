@@ -1,6 +1,8 @@
 # Vidéo explicative et code coverage
 
 ## Vidéo démo du script et de l'execution des tests unitaires
+Voici une vidéo montrant les fonctionnalités du code ainsi que l'execution des tests unitaires.
+
 https://youtu.be/6sVLd9SKqO0
 
 ## Code coverage
