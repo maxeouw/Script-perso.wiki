@@ -2,6 +2,9 @@
 
 ## Introduction
 
+### Code main
+
+
 Ce document présente une description détaillée des fonctionnalités offertes par le programme de gestion des stocks. Le programme permet de consolider des fichiers CSV, d'effectuer des recherches dans les données, et de générer des rapports récapitulatifs. Ces fonctionnalités sont conçues en respectant les critères SMART (Spécifique, Mesurable, Atteignable, Pertinent et Temporel).
 
 ## Objectifs SMART
