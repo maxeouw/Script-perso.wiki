@@ -6,7 +6,7 @@
 https://github.com/maxeouw/Script-perso/blob/7332df8fb0f84b7df968435943b0157cde8bd5f0/main.py#L1C1-L172C11
 
 ### Code de test
-https://github.com/maxeouw/Script-perso/blob/d70a2c8c8d2b84f567b334064f3f1204a1ea38b6/test.py#L1C1-L189C20
+https://github.com/maxeouw/Script-perso/blob/7332df8fb0f84b7df968435943b0157cde8bd5f0/test.py#L1C1-L267C20
 
 Ce document présente une description détaillée des fonctionnalités offertes par le programme de gestion des stocks. Le programme permet de consolider des fichiers CSV, d'effectuer des recherches dans les données, et de générer des rapports récapitulatifs. Ces fonctionnalités sont conçues en respectant les critères SMART (Spécifique, Mesurable, Atteignable, Pertinent et Temporel).
 
